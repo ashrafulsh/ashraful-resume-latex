@@ -44,7 +44,7 @@
   {\fontsize{19}{23}\selectfont\textbf{MD Ashraful Islam}}\\[5pt]
   {\fontsize{11}{13}\selectfont\textbf{Full-Stack Software Engineer \textbar{} Team Lead}}\\[3pt]
   \href{mailto:ashraful.codesmith@gmail.com}{ashraful.codesmith@gmail.com} \ \textbar{} \ \href{tel:+8801675996598}{+880 1675 996598}\\[2pt]
-  \href{https://ashraful.uk/}{ashraful.uk} \ \textbar{} \ \href{https://github.com/Srabon444}{github.com/Srabon444} \ \textbar{} \ \href{https://www.linkedin.com/in/ashraful-islam-rabby/}{linkedin.com/in/ashraful-islam-rabby}
+  \href{https://ashraful.uk/}{ashraful.uk} \ \textbar{} \ \href{https://github.com/ashrafulsh}{github.com/ashrafulsh} \ \textbar{} \ \href{https://www.linkedin.com/in/ashrafulsh/}{linkedin.com/in/ashrafulsh}
 \end{center}
 \vspace{-8pt}
 
@@ -95,9 +95,9 @@ Full-Stack Software Engineer with 3.7+ years building enterprise SaaS, ERP and b
 \clearpage
 \section{PROJECTS}
 \begin{itemize}
-  \item \textbf{\href{https://github.com/Srabon444/mailtriage-pro}{MailTriage Pro}} (\href{https://srabon444.github.io/mailtriage-pro/}{system design}): Human-in-the-loop AI that answers a bank's support inbox 24/7. Keyword rules and sentence embeddings (all-mpnet-base-v2) vote on every email, a local LLM (Qwen2.5 on Ollama/vLLM) breaks ties under a JSON schema, and complaints go to a person. 90\% auto-reply precision at 2$\times$ keyword-only coverage on a held-out test set, \textasciitilde60 ms per email, no cloud AI; crash-safe sends, PII masking and prompt-injection guards.\\
+  \item \textbf{\href{https://github.com/ashrafulsh/mailtriage-pro}{MailTriage Pro}} (\href{https://ashrafulsh.github.io/mailtriage-pro/}{system design}): Human-in-the-loop AI that answers a bank's support inbox 24/7. Keyword rules and sentence embeddings (all-mpnet-base-v2) vote on every email, a local LLM (Qwen2.5 on Ollama/vLLM) breaks ties under a JSON schema, and complaints go to a person. 90\% auto-reply precision at 2$\times$ keyword-only coverage on a held-out test set, \textasciitilde60 ms per email, no cloud AI; crash-safe sends, PII masking and prompt-injection guards.\\
   \textit{Python, FastAPI, sentence-transformers, Ollama, vLLM, SQLite, Docker, pytest, GitHub Actions CI}
-  \item \textbf{\href{https://github.com/Srabon444/formlens-pro}{FormLens Pro}} (\href{https://srabon444.github.io/formlens-pro/}{system design}): Document AI that turns scanned bank forms into validated JSON. A vision-language model extracts fields under a strict JSON schema, banking rules check every field twice, and four-eyes approval gates the core-banking hand-off; every step lands in a hash-chained, tamper-evident audit log. 97.9\% field accuracy, 2.9 s per form, async API with a background worker and retry with backoff.\\
+  \item \textbf{\href{https://github.com/ashrafulsh/formlens-pro}{FormLens Pro}} (\href{https://ashrafulsh.github.io/formlens-pro/}{system design}): Document AI that turns scanned bank forms into validated JSON. A vision-language model extracts fields under a strict JSON schema, banking rules check every field twice, and four-eyes approval gates the core-banking hand-off; every step lands in a hash-chained, tamper-evident audit log. 97.9\% field accuracy, 2.9 s per form, async API with a background worker and retry with backoff.\\
   \textit{Python, FastAPI, Gemini API, Qwen3-VL (vLLM), SQLite, Docker, pytest, GitHub Actions CI}
   \item \textbf{\href{https://hrms.ashraful.uk/}{HRMS Pro}:} Multi-tenant SaaS HR platform from hiring to payroll to exit, with Postgres row-level security per tenant, server-checked scoped permissions, BullMQ workers and read-only AI tools that run with the asker's access. p95 latency cut from 766ms to 156ms (k6), 1,700+ automated tests, HR work 35\% faster.\\
   \textit{SvelteKit, TypeScript, PostgreSQL, Redis, Drizzle, BullMQ, Playwright, k6, Docker}

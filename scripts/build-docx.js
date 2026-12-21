@@ -62,8 +62,8 @@ const children = [
     link("ashraful.codesmith@gmail.com", "mailto:ashraful.codesmith@gmail.com")] }),
   new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 120 },
     border: { bottom: { style: BorderStyle.SINGLE, size: 12, color: "AAAAAA", space: 6 } },
-    children: [link("Github", "https://github.com/Srabon444"), new TextRun({ text: " | ", size: SZ, font: BODY }),
-      link("ashraful-islam-rabby", "https://www.linkedin.com/in/ashraful-islam-rabby/"),
+    children: [link("Github", "https://github.com/ashrafulsh"), new TextRun({ text: " | ", size: SZ, font: BODY }),
+      link("ashrafulsh", "https://www.linkedin.com/in/ashrafulsh/"),
       new TextRun({ text: " | ", size: SZ, font: BODY }), link("www.ashraful.uk", "https://www.ashraful.uk")] }),
 
   section("PROFILE SUMMARY"),
@@ -96,11 +96,11 @@ const children = [
   ]),
 
   section("PROJECTS"),
-  ...project("MailTriage Pro", "https://github.com/Srabon444/mailtriage-pro", "Human-in-the-loop AI email triage", [
+  ...project("MailTriage Pro", "https://github.com/ashrafulsh/mailtriage-pro", "Human-in-the-loop AI email triage", [
     "Answers a bank's support inbox 24/7: keyword rules and sentence embeddings (all-mpnet-base-v2) vote on every email, a local LLM (Qwen2.5 on Ollama/vLLM) breaks ties under a JSON schema, and complaints go to a person.",
     "**90%** auto-reply precision at **2×** keyword-only coverage on a held-out test set, **~60 ms** per email, no cloud AI; crash-safe sends, PII masking and prompt-injection guards.",
   ], "Python, FastAPI, sentence-transformers, Ollama, vLLM, SQLite, Docker, pytest, GitHub Actions CI"),
-  ...project("FormLens Pro", "https://github.com/Srabon444/formlens-pro", "Document AI for bank forms", [
+  ...project("FormLens Pro", "https://github.com/ashrafulsh/formlens-pro", "Document AI for bank forms", [
     "Turns scanned bank forms into validated JSON: a vision-language model extracts fields under a strict JSON schema, banking rules check every field twice, and four-eyes approval gates the core-banking hand-off.",
     "**97.9%** field accuracy, **2.9 s** per form, async API with a background worker and retry with backoff; every step lands in a hash-chained, tamper-evident audit log.",
   ], "Python, FastAPI, Gemini API, Qwen3-VL (vLLM), SQLite, Docker, pytest, GitHub Actions CI"),
