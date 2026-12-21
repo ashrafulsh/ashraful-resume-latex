@@ -1,214 +1,126 @@
 %-------------------------
-% Resume in LateX
+% Resume in LaTeX
 % Author : MD Ashraful Islam
 %------------------------
 
-\documentclass[letterpaper,12pt]{article}
+\documentclass[a4paper]{article}
 
-\usepackage{latexsym}
-\usepackage[empty]{fullpage}
+\usepackage[a4paper,left=14mm,right=14mm,top=8mm,bottom=10mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=1]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
 \usepackage{titlesec}
-\usepackage{marvosym}
-\usepackage[usenames,dvipsnames]{color}
-\usepackage{xcolor}
-\usepackage{verbatim}
+\usepackage[letterspace=60]{microtype}
 \usepackage{enumitem}
 \usepackage{needspace}
 \usepackage[hidelinks]{hyperref}
-\usepackage{fancyhdr}
 \usepackage[english]{babel}
-\usepackage{tabularx}
-\usepackage{charter}
 \input{glyphtounicode}
-
-% Accent color
-\definecolor{accent}{HTML}{1A56DB}
-
-\pagestyle{fancy}
-\fancyhf{}
-\fancyfoot{}
-\renewcommand{\headrulewidth}{0pt}
-\renewcommand{\footrulewidth}{0pt}
-
-% Adjust margins
-\addtolength{\oddsidemargin}{-0.6in}
-\addtolength{\evensidemargin}{-0.6in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.6in}
-\addtolength{\textheight}{1.0in}
-
-\urlstyle{same}
-
-\raggedbottom
-\raggedright
-\setlength{\tabcolsep}{0in}
-
-% Sections formatting with accent color
-\titleformat{\section}{
-  \vspace{-4pt}\raggedright\large\color{accent}
-}{}{0em}{}[\color{accent}\titlerule \vspace{-6pt}]
-
 \pdfgentounicode=1
 
-%-------------------------
-% Custom commands
-\newcommand{\resumeItem}[2]{
-  \item\small{
-    \textbf{#1}{: #2 \vspace{-2pt}}
-  }
-}
+\pagestyle{empty}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
 
-\newcommand{\resumeHeading}[4]{
-    \begin{tabular*}{0.99\textwidth}[t]{l@{\extracolsep{\fill}}r}
-      \textbf{#1} & #2 \\
-      \small#3 & \small #4 \\
-    \end{tabular*}\vspace{-5pt}
-}
+\newcommand{\bodyfont}{\fontsize{9.3}{12.8}\selectfont}
 
-\newcommand{\resumeSubheading}[4]{
-  \Needspace{4\baselineskip}\vspace{-1pt}\item
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-      \textbf{#1} & \small #2 \\
-      \small\textit{#3} & \small\textit{#4} \\
-    \end{tabular*}\vspace{-5pt}
-}
+\titleformat{\section}{\fontsize{10.5}{12.6}\bfseries}{}{0em}{\lsstyle}[\vspace{-8.5pt}\rule{\textwidth}{0.8pt}]
+\titlespacing*{\section}{0pt}{9pt}{2pt}
 
-\newcommand{\resumeSubSubheading}[2]{
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \small#1 & \small #2 \\
-    \end{tabular*}\vspace{-5pt}
-}
+\setlist[itemize]{leftmargin=14pt,labelsep=6pt,itemsep=1.4pt,parsep=0pt,topsep=1pt,partopsep=0pt,label=\textbullet,after=\addvspace{10pt}}
 
-\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
-
-\renewcommand{\labelitemii}{$\circ$}
-
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
-\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
-
-%-------------------------------------------
-%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
+\newcommand{\company}[2]{\Needspace{4\baselineskip}{\fontsize{10}{12.5}\selectfont\textbf{#1}\hfill #2}\par\vspace{3.5pt}}
+\newcommand{\role}[1]{\textbf{\textit{#1}}\par}
+\newcommand{\entry}[2]{{\fontsize{10}{12.5}\selectfont\textbf{#1}\hfill #2}\par\vspace{3.5pt}}
+\newcommand{\skill}[2]{\textbf{#1:} #2\par\vspace{1.4pt}}
 
 \begin{document}
+\bodyfont
 
 %----------HEADING-----------------
-\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-  \textbf{\href{https://www.ashraful.uk}{\Large\color{accent} MD Ashraful Islam}} &
-  \href{mailto:ashraful.codesmith@gmail.com}{ashraful.codesmith@gmail.com} \\
-  \textbf{Full-Stack Software Engineer} &
-  \href{https://www.ashraful.uk}{ashraful.uk} \textbf{·} \href{tel:+8801675996598}{+880-1675-996598} \\
-  \href{https://github.com/Srabon444}{github.com/Srabon444} \textbf{·} \href{https://www.linkedin.com/in/ashraful-islam-rabby/}{linkedin.com/in/ashraful-islam-rabby} &
-  Dhaka, Bangladesh \\
-\end{tabular*}
+\begin{center}
+  {\fontsize{19}{23}\selectfont\textbf{MD Ashraful Islam}}\\[5pt]
+  {\fontsize{11}{13}\selectfont\textbf{Full-Stack Software Engineer \textbar{} Team Lead}}\\[3pt]
+  \href{mailto:ashraful.codesmith@gmail.com}{ashraful.codesmith@gmail.com} \ \textbar{} \ \href{tel:+8801675996598}{+880 1675 996598}\\[2pt]
+  \href{https://ashraful.uk/}{ashraful.uk} \ \textbar{} \ \href{https://github.com/Srabon444}{github.com/Srabon444} \ \textbar{} \ \href{https://www.linkedin.com/in/ashraful-islam-rabby/}{linkedin.com/in/ashraful-islam-rabby}
+\end{center}
+\vspace{-8pt}
 
-\vspace{2pt}
+%-----------SUMMARY-----------------
+\section{PROFILE SUMMARY}
+Full-Stack Software Engineer with 3.7+ years building enterprise SaaS, ERP and booking platforms with TypeScript, React, Next.js, Node.js and PostgreSQL. Builds a multi-industry SaaS ERP for BDO Singapore on SAP Business One workflows, leads a team of 5 engineers and is the main technical contact for 2 clients. Builds AI products, from RAG and document AI to human-in-the-loop LLM triage, and ships through an agentic workflow with custom coding agents, with a record of large performance gains (8s to 225ms).
 
 %-----------EXPERIENCE-----------------
-\section{EXPERIENCE}
-  \resumeSubHeadingListStart
+\section{WORK EXPERIENCE}
 
-    \resumeSubheading
-      {Techzu Ichicode Pte Ltd}{Singapore (Hybrid)}
-      {Software Engineer II}{Nov 2025 -- Present}
-      \resumeItemListStart
-        \resumeItem{ERP Platform (Team Lead)}
-          {Build \textbf{two SaaS ERP products} on SAP Business One workflows for BDO clients in Singapore and lead a team of \textbf{5 developers} on one of them; own task breakdown, technical decisions and code review for that project.}
-        \resumeItem{Client Management}
-          {Primary technical contact for \textbf{2 BDO clients}; run requirement meetings directly and turn procurement, accounting and service-contract processes into specs and delivery plans.}
-        \resumeItem{Agentic AI Development}
-          {Deliver features through an agentic workflow across Claude Code, Codex and Cursor: agents handle scaffolding, tests and first-pass code while I own design, review and quality. Built the team's Claude Code setup with custom agents for implementation, PR review, regression checks and E2E smoke tests; now used team-wide, it cut review time by \textbf{70\%+}.}
-        \resumeItem{Standards \& Hiring}
-          {Authored the team's reusable-code plan, the ERP testing strategy and its E2E scope; evaluate technical assessments for engineering hires.}
-        \resumeItem{Performance Architecture}
-          {Replaced multi-table JOINs in the Item Master API with a two-phase paginated query and parallel sub-queries, cutting response time from \textbf{$\sim$8s to $\sim$225ms (97\%)}.}
-        \resumeItem{Purchasing \& Finance}
-          {Designed and delivered the Purchasing module across \textbf{6 document types}, with automated journal entries and GL determination feeding the financial statements.}
-        \resumeItem{Platform Engineering}
-          {Built shared pieces the team reuses: a config-driven reporting engine, a cron scheduler with cross-replica locking, and configurable rate limiting on public endpoints.}
-      \resumeItemListEnd
+\company{Techzu Ichicode Pte. Ltd. — Singapore, hybrid}{Nov 2025 – Present}
+\role{Software Engineer II (Team Lead)}
+\begin{itemize}
+  \item \textbf{Ownership:} Own Purchasing end to end and most of Administration and Service, plus the testing strategy, reusable components and security gates, of a multi-industry SaaS ERP for BDO Singapore, live for medical-equipment and food \& beverage businesses.
+  \item \textbf{Team \& delivery:} Lead 5 engineers on one of two SaaS ERP products built on SAP Business One workflows: sprint planning, task breakdown, system design decisions, code review and technical hiring assessments.
+  \item \textbf{Client management:} Main technical contact for 2 BDO clients; run requirement meetings and turn procurement, accounting and service-contract processes into specs and delivery plans.
+  \item \textbf{Procure-to-pay:} Designed the purchasing flow of 6 linked documents, Purchase Request to Goods Return, with automated journal entries and GL determination feeding the financial statements.
+  \item \textbf{Shared platform:} Built the config-driven reporting engine, a distributed cron scheduler with cross-replica locking and configurable rate limiting on public endpoints.
+  \item \textbf{Performance:} Rebuilt the Item Master API as a two-phase paginated query with parallel sub-queries, cutting response time from \textasciitilde8s to \textasciitilde225ms (97\%).
+  \item \textbf{AI engineering:} Designed the team's agentic workflow on Claude Code: custom agents for implementation, PR review, regression checks and E2E smoke tests, custom skills and evals, and hooks that block unsafe changes; adopted team-wide, it cut code review time by 70\%+.
+\end{itemize}
 
-    \resumeSubheading
-      {Tech Analytica Limited}{Dhaka, Bangladesh}
-      {Full-Stack Software Engineer}{Aug 2024 -- Sep 2025}
-      \resumeItemListStart
-        \resumeItem{Ambufast (Project Lead)}
-          {Led end-to-end delivery of Bangladesh's largest ambulance booking platform, with Google Maps routing and the full booking $\rightarrow$ dispatch $\rightarrow$ billing $\rightarrow$ payment lifecycle.}
-        \resumeItem{Operations CMS}
-          {Built the admin and call-operator CMS for bookings, payments and billing, raising operational efficiency by \textbf{40\%}; added KPI dashboards and automated invoice generation.}
-        \resumeItem{JS Green Media}
-          {Delivered an SEO-optimized landscaping booking platform with a dynamic form builder and admin CMS, cutting missed client inquiries by \textbf{50\%}.}
-        \resumeItem{Performance \& SEO}
-          {Reduced API call overhead by \textbf{25\%} through caching and leaner data handling; page loads \textbf{35\%} faster for \textbf{1,000+} monthly users.}
-        \resumeItem{Mentorship \& Delivery}
-          {Mentored a junior developer through task planning and code review; kept a \textbf{94\%} on-schedule delivery rate.}
-      \resumeItemListEnd
+\company{Tech Analytica Limited — Dhaka, Bangladesh}{Aug 2024 – Sep 2025}
+\role{Full-Stack Software Engineer}
+\begin{itemize}
+  \item \textbf{Ambufast (project lead):} Led delivery of Bangladesh's largest ambulance booking platform on Next.js, NestJS and Prisma: Google Maps routing and the full booking $\rightarrow$ dispatch $\rightarrow$ billing $\rightarrow$ payment flow.
+  \item \textbf{Operations CMS:} Built the admin and call-operator CMS for bookings, payments and billing, with KPI dashboards and automated invoices, raising operational efficiency by 40\%.
+  \item \textbf{JS Green Media:} Delivered an SEO-optimised landscaping booking platform with a dynamic form builder and admin CMS, cutting missed client inquiries by 50\%.
+  \item \textbf{Performance:} Cut API call overhead by 25\% through caching and leaner data handling; pages load 35\% faster for 1,000+ monthly users.
+  \item \textbf{Mentorship:} Mentored a junior developer through task planning and code review; kept a 94\% on-schedule delivery rate.
+\end{itemize}
 
-    \resumeSubheading
-      {RISIDIO}{London, UK (Remote, Contract)}
-      {Software Developer}{Jun 2024 -- Jul 2024}
-      \resumeItemListStart
-        \resumeItem{Codebase Overhaul}
-          {Improved performance and readability of a Next.js codebase for a UK blockchain and digital collectibles client; cut codebase size by \textbf{15\%} through Tailwind refactoring and component consolidation.}
-        \resumeItem{Content Operations}
-          {Streamlined content updates in Prismic CMS for faster, more accurate publishing.}
-        \resumeItem{Stability}
-          {Debugged and resolved key production issues for a stable, user-friendly site.}
-      \resumeItemListEnd
+\company{RISIDIO — London, UK, remote contract}{Jun 2024 – Jul 2024}
+\role{Software Developer}
+\begin{itemize}
+  \item \textbf{Codebase overhaul:} Refactored a Next.js codebase for a UK blockchain and digital collectibles client, cutting its size by 15\% through Tailwind refactoring and component consolidation.
+  \item \textbf{Content \& stability:} Streamlined content updates in Prismic CMS and fixed key production bugs before release.
+\end{itemize}
 
-    \resumeSubheading
-      {GALAXY-NET BD}{Dhaka, Bangladesh}
-      {Jr. Full-Stack Developer}{Jan 2023 -- Mar 2024}
-      \resumeItemListStart
-        \resumeItem{Client Projects}
-          {Built responsive React and Tailwind CSS frontends from finalized client designs, and Node.js/Express APIs on MongoDB and Firebase, across multiple client projects.}
-        \resumeItem{Process Improvement}
-          {Introduced Agile sprints to the team, cutting development cycle time by \textbf{25\%}.}
-        \resumeItem{Quality \& Collaboration}
-          {Ran manual QA before releases and worked closely with UX and development teams to keep builds aligned with design.}
-      \resumeItemListEnd
-
-  \resumeSubHeadingListEnd
+\company{GALAXY-NET BD — Dhaka, Bangladesh}{Jan 2023 – Mar 2024}
+\role{Jr. Full-Stack Developer}
+\begin{itemize}
+  \item \textbf{Client projects:} Built React and Tailwind CSS frontends from client designs, and Node.js/Express APIs on MongoDB and Firebase.
+  \item \textbf{Process:} Introduced Agile sprints, cutting development cycle time by 25\%; ran manual QA before each release.
+\end{itemize}
 
 %-----------PROJECTS-----------------
+\clearpage
 \section{PROJECTS}
-  \resumeSubHeadingListStart
-    \resumeSubItem{\href{https://youtu.be/xep1fDpQrZE}{Porashona} (AI study companion, in development)}
-      {RAG tutor for Bangladeshi Class 11--12 students over NCTB curriculum documents (pgvector). Every answer cites its page, says ``not in the book'' when nothing matches, and calculations are checked automatically. Bring-your-own Anthropic, OpenAI or Gemini key, admin budget, usage and audit log, and a Remotion pipeline for narrated Bengali videos reviewed by a person before publishing.}
-    \resumeSubItem{\href{https://github.com/Srabon444/clickup-discord-notifier}{ClickUp $\rightarrow$ Discord Notifier} (self-hosted team automation)}
-      {Turns ClickUp activity into Discord notifications with real @mentions and a weekly ticket-coverage report, saving developers \textbf{nearly 6 hours a week}. A log dashboard records every event with its delivery status and raw payload for incident review. Next.js, Supabase.}
-    \resumeSubItem{\href{https://github.com/Srabon444/team-timesheet}{Team Timesheet} (internal Techzu tool)}
-      {Used by \textbf{20+ users} and saves developers \textbf{140+ hours a month}: per-project timers that auto-fill the company's daily timesheet form, across Chrome extension, desktop (Tauri) and Android apps synced through Google Drive.}
-    \resumeSubItem{\href{https://github.com/Srabon444/meal-flow}{MealFlow} (internal Techzu tool)}
-      {Used by \textbf{20+ users}: office meal ordering, tally, dues and cancel-approval workflow; one SvelteKit + Supabase build ships to web, desktop (Tauri) and Android.}
-    \resumeSubItem{\href{https://github.com/Srabon444/htms-pro}{HRMS Pro} (internal HR system)}
-      {Automates HR work and cuts the time it takes by \textbf{35\%}: staff directory, attendance, recruitment (ATS) and KPI reporting that replaced a manual weekly report. SvelteKit, Supabase, Chart.js.}
-    \resumeSubItem{\href{https://marketplace.visualstudio.com/items?itemName=ashraful.claude-auto-resume}{Claude Auto-Resume} (VS Code Marketplace)}
-      {Published extension that resumes Claude Code chats after a usage limit resets: per-chat timers, and key sending across Windows, macOS, X11 and Wayland.}
-  \resumeSubHeadingListEnd
+\begin{itemize}
+  \item \textbf{\href{https://github.com/Srabon444/mailtriage-pro}{MailTriage Pro}} (\href{https://srabon444.github.io/mailtriage-pro/}{system design}): Human-in-the-loop AI that answers a bank's support inbox 24/7. Keyword rules and sentence embeddings (all-mpnet-base-v2) vote on every email, a local LLM (Qwen2.5 on Ollama/vLLM) breaks ties under a JSON schema, and complaints go to a person. 90\% auto-reply precision at 2$\times$ keyword-only coverage on a held-out test set, \textasciitilde60 ms per email, no cloud AI; crash-safe sends, PII masking and prompt-injection guards.\\
+  \textit{Python, FastAPI, sentence-transformers, Ollama, vLLM, SQLite, Docker, pytest, GitHub Actions CI}
+  \item \textbf{\href{https://github.com/Srabon444/formlens-pro}{FormLens Pro}} (\href{https://srabon444.github.io/formlens-pro/}{system design}): Document AI that turns scanned bank forms into validated JSON. A vision-language model extracts fields under a strict JSON schema, banking rules check every field twice, and four-eyes approval gates the core-banking hand-off; every step lands in a hash-chained, tamper-evident audit log. 97.9\% field accuracy, 2.9 s per form, async API with a background worker and retry with backoff.\\
+  \textit{Python, FastAPI, Gemini API, Qwen3-VL (vLLM), SQLite, Docker, pytest, GitHub Actions CI}
+  \item \textbf{\href{https://hrms.ashraful.uk/}{HRMS Pro}:} Multi-tenant SaaS HR platform from hiring to payroll to exit, with Postgres row-level security per tenant, server-checked scoped permissions, BullMQ workers and read-only AI tools that run with the asker's access. p95 latency cut from 766ms to 156ms (k6), 1,700+ automated tests, HR work 35\% faster.\\
+  \textit{SvelteKit, TypeScript, PostgreSQL, Redis, Drizzle, BullMQ, Playwright, k6, Docker}
+  \item \textbf{\href{https://youtu.be/xep1fDpQrZE}{Porashona}:} RAG tutor for Class 11--12 students over NCTB textbooks that cites the page behind every answer, with bring-your-own LLM keys (Anthropic, OpenAI, Gemini), per-user budgets and an audit log.\\
+  \textit{FastAPI, Next.js, PostgreSQL, pgvector}
+  \item \textbf{\href{https://marketplace.visualstudio.com/items?itemName=ashraful.claude-auto-resume}{Claude Auto-Resume}:} Published VS Code Marketplace extension that resumes Claude Code sessions after a usage limit resets, on Windows, macOS, X11 and Wayland.
+\end{itemize}
 
 %--------SKILLS------------
-\section{SKILLS}
-\vspace{4pt}
-\begin{tabular*}{\textwidth}{@{}l@{\hskip 0.3in}l@{}}
-  \textbf{Frontend}     & React, Next.js, TypeScript, Ant Design, Tailwind CSS, TanStack Query, Zustand, Svelte \\[3pt]
-  \textbf{Backend}      & Node.js, Express, NestJS, FastAPI, REST APIs, Sequelize, Prisma \\[3pt]
-  \textbf{Data}         & PostgreSQL, pgvector, MongoDB, Redis, Supabase, Firebase \\[3pt]
-  \textbf{AI / Agents}  & Claude Code, Codex, Cursor, MCP, RAG, Anthropic / OpenAI / Gemini APIs \\[3pt]
-  \textbf{ERP Domain}   & SAP Business One workflows, Procurement, Journal Entries \& GL Determination \\[3pt]
-  \textbf{DevOps}       & Docker, Git, Vercel, Digital Ocean, Coolify, PM2 \\
-\end{tabular*}
-\vspace{4pt}
+\section{KEY SKILLS}
+\skill{Architecture}{System design, SaaS ERP architecture, Multi-tenancy, REST API design, Message queues \& event-driven workflows, Caching strategies, Licensing \& reporting systems}
+\skill{Languages}{TypeScript, JavaScript, SQL, Go, Python}
+\skill{Frontend}{React, Next.js, React Native, Svelte/SvelteKit, TanStack Query, Zustand}
+\skill{Backend}{Node.js, Bun, Express, NestJS, FastAPI, WebSocket, BullMQ}
+\skill{Data}{PostgreSQL, MySQL, Redis, MongoDB, RabbitMQ, pgvector, Supabase, Firebase, Sequelize, Prisma, TypeORM, Mongoose, Drizzle}
+\skill{AI \& agents}{LLM integration (OpenAI, Anthropic, Gemini), RAG, Embeddings \& semantic search, Vision-language models, Document AI, Local LLMs (Ollama, vLLM), Agentic development, Custom coding agents, Claude Code, MCP}
+\skill{Cloud \& DevOps}{Azure, DigitalOcean, Docker, Coolify, Linux, PM2, CI/CD (GitHub Actions), Nginx, Cloudflare, Vercel, Git}
+\skill{Quality \& observability}{Playwright, Cypress, Vitest, Jest, Supertest, k6 load testing, E2E test strategy, Sentry, Pino structured logging, ESLint, Husky, Security gates}
+\skill{ERP domain}{SAP Business One workflows, Procure-to-pay, Journal entries \& GL determination}
 
 %-----------EDUCATION-----------------
 \section{EDUCATION}
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {United International University (UIU)}{Dhaka, Bangladesh}
-      {B.Sc. in Computer Science \& Engineering}{Mar 2016 -- Aug 2021}
-  \resumeSubHeadingListEnd
+\entry{B.Sc. in Computer Science \& Engineering, United International University (UIU)}{2016 – 2021}
 
-%-------------------------------------------
 \end{document}
